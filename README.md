@@ -7,7 +7,7 @@ TDK project, Corvinus University of Budapest.
 ## Files
 
 - `simulations_parallel.R`: runs the simulation and writes `simulation_results_summary.csv`
-- `diagrams_v2_shiny.R`: makes the plots and regressions, then starts the Shiny app
+- `diagrams_shiny.R`: makes the plots and regressions, then starts the Shiny app
 - `distributions.xlsx`: characteristics of the distribution pairs
 
 ## License

@@ -1,4 +1,4 @@
-# Homogeneity Tests – Monte Carlo Power Study
+# Homogeneity Tests - Monte Carlo Power Study
 
 Monte Carlo comparison of statistical homogeneity tests (Chi-squared, Kolmogorov–Smirnov, Kruskal–Wallis, Cramér–von Mises, Anderson–Darling, Kuiper, Wasserstein, energy) across 23 distributions and sample sizes from 10 to 1000, with an interactive Shiny app.
 
